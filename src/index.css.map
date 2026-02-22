@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "mappings": "ACAA,OAAO,CAAC,0FAAI;ADEZ,AAAA,IAAI,CAAC;EACH,MAAM,EAAE,CAAC;EACT,WAAW,ECFN,MAAM,EAAE,UAAU;EDGvB,sBAAsB,EAAE,WAAW;EACnC,uBAAuB,EAAE,SAAS;CACnC;;AAED,AAAA,IAAI,CAAC;EACH,WAAW,EAAE,kBAAkB;CAChC",
+    "sources": [
+        "index.scss",
+        "components/variables/variables.scss"
+    ],
+    "names": [],
+    "file": "index.css"
+}

@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.container {
+  -webkit-box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+          box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+}
+
+.container .tube {
+  background: #f8f8f8;
+  border-radius: 5px;
+  height: 70px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.container .question,
+.container .text {
+  color: #85878e;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.container .text {
+  color: #323c47;
+  margin-bottom: 10px;
+}
+
+.container .line {
+  border: 1px solid #ededed;
+}
+
+.container .up,
+.container .down {
+  background: #950303;
+  border-radius: 5px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.container .down {
+  background-color: #f0f0f0;
+  margin-left: 10px;
+}
+/*# sourceMappingURL=Card.module.css.map */

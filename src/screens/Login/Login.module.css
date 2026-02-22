@@ -1,0 +1,72 @@
+.form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin-top: 5rem;
+}
+
+@media (min-width: 968px) {
+  .form {
+    padding: 0 5rem;
+  }
+}
+
+.heading {
+  color: #27156f;
+  font-weight: 400;
+}
+
+.inputText {
+  font-size: 12px;
+}
+
+.button {
+  width: 100%;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.forgot {
+  text-decoration: none;
+  color: #8569f5;
+  font-weight: 700;
+}
+
+.about {
+  color: #8569f5;
+  font-weight: 700;
+}
+
+.power {
+  color: #27156f;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.input {
+  color: #d4d4d4;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: #f4f4f4;
+  border: none;
+}
+
+.group {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  top: 8px;
+  right: 20px;
+  color: #d4d4d4;
+  font-size: 1.2rem;
+}
+/*# sourceMappingURL=Login.module.css.map */

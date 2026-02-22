@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: #b70303;
+  font-weight: 900;
+}
+
+.cards {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
+  margin: 1rem auto;
+}
+/*# sourceMappingURL=Payment.module.css.map */

@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 20px;
+  width: 97%;
+}
+
+.container .textContainer1 {
+  background: white;
+  border-radius: 20px;
+  -webkit-box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+          box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+}
+
+.container .textContainer {
+  background-color: #950303;
+  color: white;
+  padding: 10px 30px;
+  font-size: 17px;
+  font-weight: 900;
+  border-radius: 20px;
+}
+
+.container .container2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+
+.menu {
+  margin-top: 30px;
+  width: 97%;
+  height: 50%;
+}
+/*# sourceMappingURL=Dashboard.module.css.map */

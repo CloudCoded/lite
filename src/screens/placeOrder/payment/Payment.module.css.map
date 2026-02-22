@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "mappings": "ACAA,OAAO,CAAC,0FAAI;ADEZ,AAAA,OAAO,CAAC;EACN,UAAU,EAAE,MAAM;EAClB,cAAc,EAAE,SAAS;EACzB,eAAe,EAAE,SAAS;EAC1B,KAAK,ECKI,OAAO;EDJhB,WAAW,EAAE,GAAG;CACjB;;AAED,AAAA,MAAM,CAAC;EACL,OAAO,EAAE,IAAI;EACb,eAAe,EAAE,YAAY;EAC7B,MAAM,EAAE,SAAS;CAClB",
+    "sources": [
+        "Payment.module.scss",
+        "../../../components/variables/variables.scss"
+    ],
+    "names": [],
+    "file": "Payment.module.css"
+}

@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.modal .close {
+  position: absolute;
+  top: -13px;
+  left: -13px;
+  background-color: #7b7575;
+  border-radius: 50%;
+  cursor: pointer;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  width: 40px;
+  height: 40px;
+  color: white;
+}
+
+.modal .actionBtn {
+  font-size: 13px;
+  min-width: 190px;
+  border: none;
+  border-radius: 5px;
+  width: 22px;
+  padding: 9px;
+  margin: 0 0.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.modal .confirm,
+.modal .confirm:hover,
+.modal .confirm:focus {
+  background: #484545;
+  color: white;
+}
+
+.modal .reject,
+.modal .reject:hover,
+.modal .reject:focus {
+  background: #950303;
+  color: white;
+}
+/*# sourceMappingURL=ConfirmationModal.module.css.map */

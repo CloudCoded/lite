@@ -1,0 +1,24 @@
+.greeting{
+  width: 20%;
+  height: auto;
+  background-color: #ccc;
+  padding: 10px;
+  border-left: 6px solid #b70303;
+  border-radius: 8px;
+
+  p{
+     font-size: 16px;
+     font-weight: 500;
+  }
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 97%;
+}
+
+.link {
+  text-decoration: none;
+}

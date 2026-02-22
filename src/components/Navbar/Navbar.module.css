@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.navbarCont {
+  background-color: white;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbarCont .navbarContInner {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin: auto;
+  max-width: 97%;
+  padding: 10px 0;
+}
+
+.navbarCont .navbarContInner .dashboardName {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #950303;
+}
+
+.navbarCont .navbarContInner .navContentLeftIcons {
+  margin-right: 40px;
+  font-size: 20px;
+  color: #686b6f;
+  cursor: pointer;
+  position: relative;
+  background-color: #950303;
+  border-radius: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 50px;
+  height: 50px;
+}
+
+.navbarCont .navbarContInner .navContentLeftIcons .count {
+  position: absolute;
+  top: 5px;
+  right: 7px;
+  background-color: white;
+  color: #b70303;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Responsiveness */
+@media (max-width: 425px) {
+  .dashboardName {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 375px) {
+  .navContentLeftIcons {
+    margin-right: 20px;
+  }
+}
+/*# sourceMappingURL=Navbar.module.css.map */

@@ -1,0 +1,48 @@
+@import '../../../components/variables/variables.scss';
+
+.greeting{
+  width: 20%;
+  height: auto;
+  background-color: #ccc;
+  padding: 10px;
+  border-left: 6px solid #b70303;
+  border-radius: 8px;
+  margin-bottom: 5px;
+
+  p{
+     font-size: 16px;
+     font-weight: 500;
+  }
+}
+
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: $lightRed;
+  font-weight: 900;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 1rem;
+}
+.formInput {
+  box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+  border-radius: 10px;
+}
+
+.requestHeader,
+.requestHeader1 {
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 29px;
+  color: $lightRed;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+.requestHeader {
+  text-decoration: underline;
+}

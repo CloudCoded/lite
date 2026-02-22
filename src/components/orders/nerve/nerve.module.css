@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.container {
+  border-radius: 15px;
+  padding: 15px;
+  -webkit-box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+          box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+  margin: 20px 10px;
+  width: 99%;
+}
+
+.container .time {
+  color: #85878e;
+  font-size: 12px;
+}
+
+.container .innerContainer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.container .address {
+  width: 200px;
+}
+
+.container .content {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  text-overflow: ellipsis;
+}
+
+.container .content .icon {
+  border-radius: 50%;
+  background-color: #fde0e0;
+  width: 36px;
+  height: 36px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin-right: 10px;
+}
+
+.container .content .header {
+  font-size: 12px;
+  color: #707174;
+  text-transform: uppercase;
+  margin: 0%;
+  margin-bottom: 5px;
+}
+
+.container .content .text {
+  color: #07153d;
+  font-size: 14px;
+  width: 150px;
+}
+
+.container .content .button {
+  border: 1px solid #b70303;
+  color: #b70303;
+  font-size: 14px;
+  text-transform: uppercase;
+  background-color: #fff;
+  padding: 4px 15px;
+  font-weight: 700;
+}
+/*# sourceMappingURL=nerve.module.css.map */

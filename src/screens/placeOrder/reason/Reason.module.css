@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: #b70303;
+  font-weight: 900;
+}
+
+.formInput {
+  -webkit-box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+          box-shadow: 1px 2px 10px 5px rgba(112, 144, 176, 0.1);
+  border-radius: 10px;
+  /* height: 45px; */
+  /* font-size: 13px; */
+}
+
+.requestHeader,
+.requestHeader1 {
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 29px;
+  color: #b70303;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+
+.requestHeader {
+  text-decoration: underline;
+}
+
+.cards {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[3];
+      grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 1rem;
+}
+/*# sourceMappingURL=Reason.module.css.map */

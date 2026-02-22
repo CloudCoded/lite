@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap");
+.flexContainer1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 10px 0px;
+  max-width: 250px;
+  background-color: #950303;
+  height: 100%;
+}
+
+.flexContainer1 .logo {
+  padding-top: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 7px;
+  margin-bottom: 40px;
+}
+
+.flexContainer1 .icon {
+  margin-right: 30px;
+  margin-left: 10px;
+}
+
+.flexContainer1 .bottom {
+  padding: 0.3rem 1rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 30px;
+  color: white;
+  font-weight: 700;
+}
+
+.flexContainer1 .bottom .avatar {
+  background-color: white;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 3px;
+}
+
+.flexContainer1 .link,
+.flexContainer1 .link:hover,
+.flexContainer1 .link:focus {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.flexContainer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 10px 0px;
+  max-width: 100px;
+  background-color: #950303;
+  height: 100%;
+}
+
+.flexContainer .top {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.flexContainer .bottomContainer .bottom2 {
+  padding: 0.3rem 1rem;
+  margin-top: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 30px;
+  color: white;
+  font-weight: 700;
+}
+
+.flexContainer .bottomContainer .bottom2 .avatar {
+  background-color: white;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 3px;
+}
+
+.flexContainer .logo {
+  padding-top: 20px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 7px;
+  margin-bottom: 40px;
+}
+
+.flexContainer .icon {
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.flexContainer .link,
+.flexContainer .link:hover,
+.flexContainer .link:focus {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.menu {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.menu:hover {
+  width: 100%;
+  border-radius: 9px;
+  padding: 10px;
+  border: 1px solid #b70303;
+  background-color: #b70303;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.active {
+  width: 100%;
+  border-radius: 9px;
+  padding: 10px;
+  border: 1px solid #b70303;
+  background-color: #b70303;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.menu:hover,
+.active {
+  border-radius: 0px 0px 20px 0px;
+}
+/*# sourceMappingURL=Sidenav.module.css.map */

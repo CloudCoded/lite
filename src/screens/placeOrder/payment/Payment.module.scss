@@ -1,0 +1,30 @@
+@import '../../../components/variables/variables.scss';
+
+.greeting{
+  width: 20%;
+  height: auto;
+  background-color: #ccc;
+  padding: 10px;
+  border-left: 6px solid #b70303;
+  border-radius: 8px;
+  margin-bottom: 5px;
+
+  p{
+     font-size: 16px;
+     font-weight: 500;
+  }
+}
+
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: $lightRed;
+  font-weight: 900;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  margin: 1rem auto;
+}
